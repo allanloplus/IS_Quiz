@@ -345,7 +345,7 @@
       <section aria-labelledby="h-crew">
         <div class="section-head"><div><p class="eyebrow">Your guides</p><h2 id="h-crew">講師與 AI 小助理</h2></div></div>
         <div class="crew">
-          <article><img src="${img('allan-full')}" alt="Allan顧問"><div class="txt"><span class="role">Instructor 講師</span><h3>Allan顧問</h3><p>ISMS／PIMS 輔導顧問，兼任驗證機構稽核員，專長資訊安全與企業 MIS 管理。每題解說附上 ISO/IEC 27001:2022 對應控制措施與稽核小叮嚀。</p></div></article>
+          <article><img src="${img('allan-full')}" alt="Allan顧問"><div class="txt"><span class="role">Instructor 講師</span><h3>Allan顧問</h3><p>ISMS／PIMS 輔導顧問，專長資訊安全與企業 MIS 管理。每題解說附上 ISO/IEC 27001:2022 對應控制措施與稽核小叮嚀。</p></div></article>
           <article><img src="${img('arale-wave')}" alt="AI 小助理阿拉蕾"><div class="txt"><span class="role">AI Assistant AI 小助理</span><h3>阿拉蕾</h3><p>英文題目看不懂？按下「題目中文說明」，阿拉蕾幫你翻成專業的繁體中文。答對答錯，她都會陪你一起看解說。</p></div></article>
         </div>
       </section>
@@ -985,7 +985,7 @@
       g.fillStyle = NAVY; g.font = FD(40); g.fillText(name, cx, 1284);
       g.fillStyle = GRAY; g.font = FB(500, 20); g.fillText(note, cx, 1318);
     };
-    person(al, 380, '講師 Instructor', 'Allan顧問', 'ISMS／PIMS 輔導顧問・驗證機構稽核員', NAVY);
+    person(al, 380, '講師 Instructor', 'Allan顧問', 'ISMS／PIMS 輔導顧問', NAVY);
     person(ar, W - 380, 'AI 小助理 Assistant', '阿拉蕾', '陪練・中英翻譯・解題提示', TEAL);
     g.save(); g.translate(W - 330, 380); g.rotate(-0.16);
     g.strokeStyle = RED; g.fillStyle = RED; g.lineWidth = 7; g.beginPath(); g.arc(0, 0, 118, 0, Math.PI * 2); g.stroke();
